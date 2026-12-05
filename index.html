@@ -110,6 +110,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:300;padding:1rem 3rem;display:fl
 footer{border-top:1px solid var(--bd);padding:2rem 3rem;display:flex;align-items:center;justify-content:space-between}
 footer p{font-size:.75rem;color:var(--m)}
 footer a{color:var(--gold);text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer .contact{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center}
 
 @media(max-width:900px){
   .hero{grid-template-columns:1fr;padding:8rem 2rem 4rem}
@@ -296,7 +298,11 @@ footer a{color:var(--gold);text-decoration:none}
 
 <footer>
   <p>© 2026 Elyamine Dali Braham · <a href="https://instagram.com/lyamine_db">@lyamine_db</a></p>
-  <p>Built for creators who are ready.</p>
+  <p class="contact">
+    <a href="https://ig.me/m/lyamine_db" target="_blank" rel="noopener">DM on Instagram</a>
+    <span>·</span>
+    <a href="mailto:elyaminedb20@gmail.com">elyaminedb20@gmail.com</a>
+  </p>
 </footer>
 
 <script>
